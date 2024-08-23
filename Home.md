@@ -2,4 +2,5 @@
 ## Weekly Summary Reports
 ### Assignment B - Reports
 * [1 - Summary Report.pdf ](https://github.com/senithu-perera/COS30018-Intelligent-Systems/blob/main/Attempt%20Summary%20-%20Week%2001.pdf)
+* [2 - Summary Report.pdf ](https://github.com/senithu-perera/COS30018-Intelligent-Systems/blob/main/Week%202%20Attempt%20Summary.pdf)
 
