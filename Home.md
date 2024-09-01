@@ -2,5 +2,5 @@
 ## Weekly Summary Reports
 ### Assignment B - Reports
 * [1 - Summary Report.pdf ](https://github.com/senithu-perera/COS30018-Intelligent-Systems/blob/main/Attempt%20Summary%20-%20Week%2001.pdf)- Updated Tutorial Working [Code Base](https://github.com/senithu-perera/COS30018-Intelligent-Systems/blob/main/Main.py)
-* [2 - Summary Report.pdf ](https://github.com/senithu-perera/COS30018-Intelligent-Systems/blob/main/Week%202%20Attempt%20Summary.pdf)
+* [2 - Summary Report.pdf ](https://github.com/senithu-perera/COS30018-Intelligent-Systems/blob/main/Week%202%20Attempt%20Summary.pdf) - Week 2 code base progress - [Check Progress](https://github.com/senithu-perera/COS30018-Intelligent-Systems/tree/main/Week%20-%202%20progress)
 
